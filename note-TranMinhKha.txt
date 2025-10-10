@@ -1,0 +1,3 @@
+Ghi chú của Tran Minh Kha:
+- Đã tạo branch và file thành công.
+- Cần kiểm tra lại lệnh push.
